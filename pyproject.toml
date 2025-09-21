@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "mlflow-environment"
+version = "0.1.0"
+description = "mlflow environment"
+authors = ["Nick Mazurkin <mazurkin@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "3.10.18"
+
+[tool.poetry.group.mlflow.dependencies]
+mlflow = "3.4.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
