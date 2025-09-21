@@ -18,8 +18,8 @@ run:
 		mlflow server \
 			--host $(MLFLOW_HOST) \
 			--port $(MLFLOW_PORT) \
-			--backend-store-uri sqlite:///run/mlruns.db \
-			--default-artifact-root $(ROOT)/run
+			--backend-store-uri     file://$(ROOT)/runs \
+			--default-artifact-root file://$(ROOT)/artifacts
 
 # -----------------------------------------------------------------------------
 # conda environment
